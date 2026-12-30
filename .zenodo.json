@@ -1,0 +1,9 @@
+{
+  "upload_type": "dataset",
+  "title": "Ghanaian Language AI Support Tracker",
+  "description": "What 32 AI services and models publish about support for Twi, Fante, Ewe and Ga, across speech recognition, translation, text-to-speech and chat, with licence, source link and check date per row. Browsable version: https://adwumatech.ai/blog/ghanaian-language-ai-support-tracker",
+  "creators": [{"name": "AdwumaTech AI"}],
+  "license": "cc-by-4.0",
+  "keywords": ["Twi", "Fante", "Ewe", "Ga", "Akan", "Ghanaian languages", "speech recognition", "machine translation", "text-to-speech"],
+  "related_identifiers": [{"identifier": "https://adwumatech.ai/blog/ghanaian-language-ai-support-tracker", "relation": "isSupplementTo", "scheme": "url"}]
+}

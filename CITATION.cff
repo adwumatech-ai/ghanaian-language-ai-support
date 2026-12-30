@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Ghanaian Language AI Support Tracker"
+version: "2026-12-27"
+date-released: "2026-12-27"
+license: CC-BY-4.0
+url: "https://adwumatech.ai/blog/ghanaian-language-ai-support-tracker"
+authors:
+  - name: "AdwumaTech AI"
+keywords:
+  - Twi
+  - Fante
+  - Ewe
+  - Ga
+  - Akan
+  - Ghanaian languages
+  - speech recognition
+  - machine translation
+  - text-to-speech
